@@ -161,10 +161,7 @@ Business Assumption → DAX Calculation → Scenario Result → Performance Comp
 
 📸 Dashboard Screenshot
 
-<!-- Add additional dashboard screenshots here -->Main Dashboard
-
-"Main Dashboard" (Excel-Sales-Dashboard.png)
-
+https://github.com/aldrda/Excel-Sales-Analytics-Dashboard/blob/main/Excel-Sales-Dashboard.png
 ---
 
 🎬 Video Demonstration
@@ -186,10 +183,7 @@ https://lnkd.in/p/eSBHJZcs
 
 The complete Excel workbook is available here:
 
-"Download Excel Sales Analytics Dashboard" (Excel-Sales-Analytics-Dashboard.xlsx)
-
-«Make sure the Excel file is uploaded to the specified folder before using this link.»
-
+https://github.com/aldrda/Excel-Sales-Analytics-Dashboard/blob/main/Excel-Sales-Analytics-Dashboard.xls
 ---
 
 Key Learning Outcomes
