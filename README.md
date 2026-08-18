@@ -160,6 +160,8 @@ Business Assumption → DAX Calculation → Scenario Result → Performance Comp
 ---
 
 📸 Dashboard Screenshot
+[Excel-Sales-Analytics-Dashboard](Excel-Sales-Dashboard.png)
+
 
 https://github.com/aldrda/Excel-Sales-Analytics-Dashboard/blob/main/Excel-Sales-Dashboard.png
 ---
